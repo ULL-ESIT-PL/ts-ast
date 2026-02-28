@@ -1,0 +1,19 @@
+{
+  "name": "ts-ast",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx tsc && node dist/example1.js"
+  },
+  "keywords": [],
+  "author": "Casiano Rodriguez Leon <crguezl@ull.edu.es> (https://crguezl.github.io/)",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@babel/parser": "^7.29.0",
+    "recast": "^0.23.11",
+    "ts-morph": "^27.0.2",
+    "typescript": "^5.9.3"
+  }
+}
