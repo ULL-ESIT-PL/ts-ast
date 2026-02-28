@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "npx tsc && node dist/example1.js"
+    "factory": "npx tsc && node dist/ts-factory-example.js",
+    "morph": "npx tsc && node dist/ts-morph-example.js",
+    "babel": "node src/babel-recast-example.js"
   },
   "keywords": [],
   "author": "Casiano Rodriguez Leon <crguezl@ull.edu.es> (https://crguezl.github.io/)",
