@@ -8,7 +8,7 @@
     "morph": "npx tsc && node dist/ts-morph-example.js",
     "babel": "node src/babel-recast-example.js"
   },
-  "keywords": [],
+  "keywords": ["ull", "compiler", "typescript", "ast"],
   "author": "Casiano Rodriguez Leon <crguezl@ull.edu.es> (https://crguezl.github.io/)",
   "license": "ISC",
   "type": "commonjs",
